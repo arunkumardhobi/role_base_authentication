@@ -1,0 +1,5 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/rolebase_auth_test
+      database: rolebase_auth_test
